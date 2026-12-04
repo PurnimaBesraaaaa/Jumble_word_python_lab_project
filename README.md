@@ -26,10 +26,14 @@ Players take turns guessing the words.
 Enter the correct word to get 1 point.
 Type quit or exit to stop the game.
 The player with the highest score wins.
-Language Used
 
-Python
+Language Used: Python
+Done by: 
+PRITOM MONDAL(120016254024)
+PURNIMA BESRA(120016254025)
+RAHUL KUMAR(120016254026)
+MANAS MONDAL(250159)
+PUNIT PATEL(250161)
 
-Author
 
-Your Name
+

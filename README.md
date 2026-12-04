@@ -80,3 +80,10 @@ requirements.txt| Contains the external library required to run the project.
 
 Python Source File| Output File
 jumbled_word_game.py| No separate output file. The game output is displayed directly on the screen.
+
+10. Team members:
+    PRITOM MONDAL(120016254024)
+    PURNIMA BESRA(120016254025)
+    RAHUL KUMAR(120016254026)
+    MANAS MONDAL(2507159)
+    PUNIT PATEL(2507161)

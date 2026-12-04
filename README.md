@@ -1,81 +1,82 @@
-# TWO PLAYER JUMBLED WORD GAME
+Two Player Jumbled Word Game
 
-## a. Project Title and Brief Description
-**Title:** Two Player Jumbled Word Game
+1. Project Title and Description
 
-A simple Python game where two players guess words from shuffled letters. Players get points for correct answers, and the highest-scoring player wins.
+Project Name: Two Player Jumbled Word Game
 
-## b. Problem Statement
-To develop an interactive word guessing game that improves vocabulary and logical thinking.
+This is a simple Python game for two players. In this game, a random five-letter word is selected from the internet and its letters are shuffled. Players have to guess the correct word. The player who gets more correct answers wins the game.
 
-## c. Project Objectives
-1. To create a two-player game.
-2. To generate random words.
-3. To shuffle letters.
-4. To check answers and maintain scores.
-5. To declare the winner.
+2. Problem Statement
 
-## d. Algorithm / Logic Flow
-1. Start the game.
-2. Enter the number of rounds.
-3. Generate a random word.
-4. Shuffle and display its letters.
-5. Ask the player to guess.
-6. Check the answer and update the score.
-7. Switch to the next player.
-8. Repeat until rounds finish or someone quits.
-9. Display final scores and winner.
-10. End the game.
+To create a simple word guessing game where two players can play in turns, guess jumbled words and earn points for correct answers.
 
-**Flow:** Start → Enter Rounds → Generate Word → Shuffle Letters → Guess Word → Check Answer → Update Score → Change Player → Final Score → Winner → End.
+3. Project Objectives
 
-## e. Project Directory Tree
+- To create a simple two-player game using Python.
+- To generate random words.
+- To shuffle the letters of a word.
+- To check the player's answer.
+- To calculate and display scores.
+- To find the winner at the end of the game.
 
-```text
+4. Algorithm / Logic Flow
+
+1. Start the program.
+2. Display the welcome message.
+3. Set both players' scores to zero.
+4. Ask the user to enter the number of rounds.
+5. Give Player 1 a turn.
+6. Get a random five-letter word using an API.
+7. Shuffle the letters and display the jumbled word.
+8. Ask the player to guess the word.
+9. If the answer is correct, increase the player's score by one.
+10. If the player types quit or exit, stop the game.
+11. Switch turns between Player 1 and Player 2.
+12. Display the final scores.
+13. Compare the scores and announce the winner.
+14. End the program.
+
+5. Project Directory Tree
+
 Jumbled_Word_Game/
 │
 ├── jumbled_word_game.py
 ├── README.md
-└── Output/
-    └── game_output.txt
-```
+└── requirements.txt
 
-## f. Software Requirements and Dependencies
-- Python 3
-- VS Code / IDLE
-- Internet connection
-- `random` module (built-in)
-- `requests` module
+6. Software Requirements and Dependencies
 
-Install Requests using:
+- Programming Language: Python
+- IDE: Google Colab / VS Code / PyCharm
+- Libraries:
+  - random (built-in Python module)
+  - requests (used to get random words from the internet)
+- Internet Connection: Required to get random words from the API.
 
-```bash
+7. Installation and Execution Instructions
+
+Step 1: Install Python on your computer.
+
+Step 2: Install the required library using:
+
 pip install requests
-```
 
-## g. Installation and Execution Instructions
-1. Install Python 3.
-2. Install the Requests module.
-3. Save the code as `jumbled_word_game.py`.
-4. Open the terminal and run:
+Step 3: Save the Python code as "jumbled_word_game.py".
 
-```bash
+Step 4: Run the program using:
+
 python jumbled_word_game.py
-```
 
-5. Enter the rounds and play the game.
+Step 5: Enter the number of rounds and start playing.
 
-## h. Description and Functionality of Each File
+8. Description and Functionality of Each File
 
-- **jumbled_word_game.py:** Main program containing game logic, word generation, scoring and winner selection.
-- **README.md:** Contains project documentation.
-- **game_output.txt:** Intended file for storing game output.
+File Name| Description
+jumbled_word_game.py| Contains the main Python code for the game.
+README.md| Contains project information and instructions.
+requirements.txt| Contains the external library required to run the project.
 
-## i. Consolidated Table
+9. Python Source Files and Output Files
 
-| Python Source File | Output File |
-|---|---|
-| jumbled_word_game.py | game_output.txt |
-
-## Conclusion
-This project helped me understand Python functions, loops, conditional statements, random module and API requests.
+Python Source File| Output File
+jumbled_word_game.py| No separate output file. The game output is displayed directly on the screen.

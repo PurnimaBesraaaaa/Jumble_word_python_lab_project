@@ -83,7 +83,11 @@ jumbled_word_game.py| No separate output file. The game output is displayed dire
 
 10. Team members:
     PRITOM MONDAL(120016254024)
+    
     PURNIMA BESRA(120016254025)
+    
     RAHUL KUMAR(120016254026)
+    
     MANAS MONDAL(2507159)
+    
     PUNIT PATEL(2507161)

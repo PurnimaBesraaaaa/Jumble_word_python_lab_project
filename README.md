@@ -42,23 +42,20 @@ Project Name: Two Player Jumbled Word Game
 Jumble_word_python_lab_project/
 
 │
-
+|
 ├── main.py
-
+|
 ├── README.md
-
+|
 ├── requirements.txt
-
+|
 ├── LICENSE
-
+|
 ├── .gitignore
-
+|
 ├── game_output.csv
-
-│
-
+|
 └── screenshots/
-    
     ├── screenshot(1).png
     └── screenshot(2).png
 

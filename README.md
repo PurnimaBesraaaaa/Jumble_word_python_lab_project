@@ -150,6 +150,6 @@ The project was tested with different inputs to check its working and accuracy.
 2. Requests Library Documentation – https://requests.readthedocs.io/
 
 ### Acknowledgements
-We would like to express our sincere gratitude to our Lab Instructor, Dr. Kingsuk Majumdar, and STA, Mr. Rathin Roy, for their guidance and support throughout this Python Mini Project.
+We would like to express our sincere gratitude to our Lab Instructor, Dr. Kingsuk Majumdar, and STA, Mr. Rathin Roy, for their guidance and support throughout this Python Mini Project
 
 

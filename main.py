@@ -20,16 +20,20 @@ def jumbled_word_game():
 
         print("\nPlayer", player, "your turn!")
 
-        # Getting a random word from the internet
+        # Getting a random 5-letter word from the internet
         try:
-            response = requests.get(
-                "https://api.gargantuan.dev/v1/dictionary/random?lang=en",
-                timeout=10
-            )
-            response.raise_for_status()
+            while True:
+                response = requests.get(
+                    "https://api.gargantuan.dev/v1/dictionary/random?lang=en",
+                    timeout=10
+                )
+                response.raise_for_status()
 
-            data = response.json()
-            word = data["word"].lower()
+                data = response.json()
+                word = data["word"].lower()
+
+                if len(word) == 5 and word.isalpha():
+                    break
 
         except (requests.RequestException, ValueError, KeyError, TypeError):
             print("Unable to fetch a word. Please check your internet connection.")
@@ -61,9 +65,9 @@ def jumbled_word_game():
             print("Correct answer!")
 
             if player == 1:
-                player1_score += 1
+                player1_score = player1_score + 1
             else:
-                player2_score += 1
+                player2_score = player2_score + 1
 
         else:
             print("Wrong answer!")
@@ -81,8 +85,8 @@ def jumbled_word_game():
 
     # Final scores
     print("\nGAME OVER!")
-    print(f"Player 1 Final Score: {player1_score}")
-    print(f"Player 2 Final Score: {player2_score}")
+    print("Player 1 Final Score:", player1_score)
+    print("Player 2 Final Score:", player2_score)
 
     # Finding the winner
     if player1_score > player2_score:

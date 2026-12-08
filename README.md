@@ -38,7 +38,7 @@ Project Name: Two Player Jumbled Word Game
 
 ## E. Project Directory Tree
 
-   
+'''text
 Jumble_word_python_lab_project/
 
 │
@@ -60,9 +60,8 @@ Jumble_word_python_lab_project/
 └── screenshots/
 
     ├── screenshot(1).png
-    
     └── screenshot(2).png
-
+'''
 
 ## F. Software Requirements and Dependencies
 

@@ -1,12 +1,12 @@
 # Two Player Jumbled Word Game
 
-## A. Project Title and Description
+## A. Project Title and Description.
 
-Project Name: Two Player Jumbled Word Game
+Project Name: Two Player Jumbled Word Game.
 
   This is a simple Python game for two players. In this game, a random five-letter word is selected from the internet and its letters are shuffled. Players have to guess the correct word. The player who gets more correct  answers wins the game.
 
-## B. Problem Statement
+## B. Problem Statement.
 
   To create a simple word guessing game where two players can play in turns, guess jumbled words and earn points for correct answers.
 

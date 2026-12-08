@@ -38,30 +38,20 @@ Project Name: Two Player Jumbled Word Game
 
 ## E. Project Directory Tree
 
-'''text
-Jumble_word_python_lab_project/
 
-│
+Jumble_word_python_lab_project/<br>
+│<br>
+├── main.py<br>
+├── README.md<br>
+├── requirements.txt<br>
+├── LICENSE<br>
+├── .gitignore<br>
+├── game_output.csv<br>
+│<br>
+└── screenshots/<br>
+&nbsp;&nbsp;&nbsp;&nbsp;├── screenshot(1).png<br>
+&nbsp;&nbsp;&nbsp;&nbsp;└── screenshot(2).png
 
-├── main.py
-
-├── README.md
-
-├── requirements.txt
-
-├── LICENSE
-
-├── .gitignore
-
-├── game_output.csv
-
-|
-
-└── screenshots/
-
-    ├── screenshot(1).png
-    └── screenshot(2).png
-'''
 
 ## F. Software Requirements and Dependencies
 

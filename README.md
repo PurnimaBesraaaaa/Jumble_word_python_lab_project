@@ -1,4 +1,4 @@
-Two Player Jumbled Word Game
+# Two Player Jumbled Word Game
 
 A. Project Title and Description
 

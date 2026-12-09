@@ -115,7 +115,7 @@ jumbled_word_game.py| No separate output file. The game output is displayed dire
 | PURNIMA BESRA | [120016254025] | [Managed GitHub repository, README documentation and project uploads.] |
 | RAHUL KUMAR | [120016254026] | [Managed hard copies, printouts and project documentation.] |
 | MANAS MONDAL | [250159] | [Developed the Python game code and implemented the main logic.] |
-| PUNIT PATEL | [250161] | [Assisted with GitHub repository management and project uploads.] |
+| PUNIT PATEL | [250161] | [Assisted with GitHub repository management and project uploads & project report.] |
 
 All team members participated in the project and understood the overall working of the program.
 
